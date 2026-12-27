@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8fc">
+  <meta name="description" content="ChatGPT Hub – thư viện prompt tiếng Việt, hướng dẫn học tập, lập trình và sáng tạo với AI.">
+  <title>ChatGPT Hub — Prompt Library</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="ChatGPT Hub trang chủ">
+      <span class="brand-mark">✳</span><span>ChatGPT <b>Hub</b></span>
+    </a>
+    <nav class="top-actions" aria-label="Điều hướng chính">
+      <a href="#library">Thư viện</a>
+      <a href="#guide">Hướng dẫn</a>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Đổi giao diện">◐</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="pulse"></span> PROMPT LIBRARY · TIẾNG VIỆT</span>
+        <h1>Ý tưởng tốt.<br><span>Prompt rõ ràng.</span></h1>
+        <p>Kho prompt gọn gàng để học tập, lập trình, viết lách và khám phá AI hiệu quả hơn.</p>
+        <div class="hero-actions">
+          <a class="primary-btn" href="#library">Khám phá thư viện <span>↗</span></a>
+          <a class="quiet-link" href="#guide">Cách sử dụng</a>
+        </div>
+        <div class="hero-meta"><span>✦ Miễn phí</span><span>⌁ Không cần API key</span><span>▣ Tối ưu điện thoại</span></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orb orb-one"></div><div class="orb orb-two"></div>
+        <div class="prompt-window">
+          <div class="window-head"><i></i><i></i><i></i><span>prompt.md</span></div>
+          <div class="window-body">
+            <span class="code-muted"># Your next idea</span>
+            <strong>Hãy đóng vai một gia sư...</strong>
+            <span class="code-line"></span><span class="code-line short"></span>
+            <div class="window-chip">Rõ ràng · Có cấu trúc · Dễ dùng</div>
+          </div>
+        </div>
+        <div class="float-tag tag-top">✦ Learn smarter</div>
+        <div class="float-tag tag-bottom">⌘ Copy & create</div>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Tổng quan thư viện">
+      <div><strong id="promptCount">12+</strong><span>Prompt mẫu</span></div>
+      <div><strong>05</strong><span>Chủ đề</span></div>
+      <div><strong>100%</strong><span>Miễn phí</span></div>
+      <div><strong>0</strong><span>API key cần thiết</span></div>
+    </section>
+
+    <section class="library-section" id="library">
+      <div class="section-heading">
+        <div><span class="eyebrow">BẮT ĐẦU TỪ ĐÂY</span><h2>Thư viện prompt</h2><p>Chọn mẫu phù hợp, chỉnh sửa mục trong ngoặc vuông rồi sử dụng.</p></div>
+      </div>
+      <div class="toolbar">
+        <label class="searchbox"><span>⌕</span><input id="searchInput" type="search" placeholder="Tìm prompt, chủ đề..." autocomplete="off"><kbd>/</kbd></label>
+        <div class="filters" id="filters" aria-label="Lọc theo chủ đề"></div>
+      </div>
+      <div class="result-line"><span id="resultCount">Đang hiển thị tất cả prompt</span><button id="clearSearch" type="button">Xóa bộ lọc</button></div>
+      <div class="prompt-grid" id="promptGrid" aria-live="polite"></div>
+      <div class="empty-state" id="emptyState" hidden><span>⌕</span><h3>Chưa tìm thấy prompt</h3><p>Thử từ khóa khác hoặc xóa bộ lọc.</p></div>
+    </section>
+
+    <section class="guide-section" id="guide">
+      <div class="guide-intro"><span class="eyebrow">PROMPT CƠ BẢN</span><h2>Yêu cầu tốt tạo<br>kết quả rõ hơn.</h2><p>Không cần câu lệnh phức tạp. Chỉ cần cho AI đủ bối cảnh và nói rõ kết quả bạn mong muốn.</p></div>
+      <div class="guide-steps">
+        <article><span>01</span><div><h3>Nêu mục tiêu</h3><p>Bạn muốn giải quyết việc gì? Hãy nói thẳng yêu cầu.</p></div></article>
+        <article><span>02</span><div><h3>Thêm bối cảnh</h3><p>Cung cấp thông tin cần thiết, trình độ và giới hạn của nhiệm vụ.</p></div></article>
+        <article><span>03</span><div><h3>Chọn định dạng</h3><p>Yêu cầu danh sách, bảng, ví dụ, checklist hoặc từng bước.</p></div></article>
+        <article><span>04</span><div><h3>Kiểm tra lại</h3><p>Đặt câu hỏi tiếp theo và xác minh các thông tin quan trọng.</p></div></article>
+      </div>
+    </section>
+
+    <section class="notice" aria-label="Lưu ý">
+      <div class="notice-icon">ⓘ</div><div><strong>Dùng AI một cách thông minh</strong><p>Không chia sẻ mật khẩu, mã OTP, API key hay dữ liệu riêng tư. AI có thể mắc lỗi — hãy kiểm chứng thông tin quan trọng từ nguồn đáng tin cậy.</p></div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">✳</span><span>ChatGPT <b>Hub</b></span></a><p>Dự án cộng đồng độc lập · Không liên kết hoặc được OpenAI chứng thực.</p><div><a href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">Mở ChatGPT ↗</a><a href="https://github.com/manoff02uia-design/Chatgpt" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></footer>
+
+  <template id="promptTemplate">
+    <article class="prompt-card">
+      <div class="card-top"><span class="category-pill"></span><span class="card-number"></span></div>
+      <h3 class="card-title"></h3><p class="card-description"></p>
+      <div class="prompt-preview"></div>
+      <div class="card-footer"><span class="prompt-hint">✦ Có thể tùy chỉnh</span><button class="copy-btn" type="button">Sao chép <span>⧉</span></button></div>
+    </article>
+  </template>
+</body>
+</html>
